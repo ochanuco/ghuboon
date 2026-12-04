@@ -2,7 +2,7 @@ namespace Ghuboon.Infrastructure.Storage;
 
 /// <summary>
 /// All schema migrations the app knows about, in ascending version order.
-/// Migration #1 creates the schema described in PLAN.md (Phase 5).
+/// Migration #1 creates the initial schema (PLAN.md Phase 5).
 /// Migration #2 (issues #32, #37, #42) re-creates the FK-constrained tables to
 /// guarantee that pre-#12 installations gain the ON DELETE CASCADE foreign
 /// keys, switches <c>notification_local_states</c> to a composite primary key
