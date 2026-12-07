@@ -19,7 +19,7 @@
          drive Dispatcher.UIThread ourselves — the .XUnit adapter package
          depends on xunit v3 and would conflict with the rest of the suite
          on xunit v2. -->
-    <PackageReference Include="Avalonia.Headless" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Headless" Version="12.2.0" />
   </ItemGroup>
 
   <ItemGroup>
